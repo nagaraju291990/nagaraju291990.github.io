@@ -2,7 +2,7 @@ const RITUALS = {
   "pedda-odi-biyyam": {
     titleTe: "పెద్ద ఒడి బియ్యం సామాగ్రి",
     titleEn: "Pedda Odi Biyyam Items",
-    tag: "వివాహ / శుభ కార్యం • Traditional Ritual",
+    tag: "శుభ కార్యం • Traditional Ritual",
     description:
       "Complete list of groceries, auspicious items, traditional utensils, clothing, flowers and other materials required for the Pedda Odi Biyyam ceremony.",
 
