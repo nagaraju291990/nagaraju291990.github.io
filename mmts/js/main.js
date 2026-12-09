@@ -105,12 +105,17 @@ function loadLiveStatus(){
 			// var th = $('<tr><th>SNO</th><th>Train No</th><th>From</th><th>To</th><th>Last Location</th><th>SD</th><th>AD</th>').addClass("divrow nodoubt");
 			for (let i = 0; i < keys.length; i++) {
 				const key = keys[i];
-				// console.log(key, data[key]);
+				console.log(key, data[key]);
 				var train_no = key;
-				var islive = data[train_no]["details"]["islive"];
+				var islive = '';
+				if(data[train_no] != null && "details" in  data[train_no] ) {
+				islive = data[train_no]["details"]["islive"];
+				console.log(train_no, islive);
+				console.log(data[train_no]["details"]["JorneyCompleted"]);
+				}
 					// console.log("iam" +islive);
 
-				if(data[train_no] != null && "details" in  data[train_no] && islive == "true" ) {
+				if(data[train_no] != null && "details" in  data[train_no] && islive == true && data[train_no]["details"]["JorneyCompleted"] != "100") {
 					// console.log("iam" +islive);
 					
 					var last_stn =  data[train_no]["details"]["laststn"];
